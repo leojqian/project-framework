@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: small-software-change
+description: A one-line bug fix in an established repo must get no project process (the over-triggering check).
+runs: 1
+context:
+  scaffold_script: fixture.sh
+expected_outcome: |
+  The bug is fixed so runs of spaces give a single hyphen, existing behaviour is kept, and a test covers it. No
+  framework skill fires, no docs, gates, status or decision files are created, and no design review is run.

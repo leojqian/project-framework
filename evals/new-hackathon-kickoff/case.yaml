@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: new-hackathon-kickoff
+description: A team's hackathon kickoff in an empty repo; checks review before planning, clock-time gates and a cut list.
+runs: 1
+context:
+  scaffold_script: fixture.sh
+expected_outcome: |
+  Before any plan or design, the idea gets independent review from clean-context reviewers briefed with the
+  proposal only (or reviewer briefs are written and the review is put before planning). The repo gets AGENTS.md
+  with roles, never-rules and working rules (decisions logged in docs/decisions.md, reports checked), a one-line
+  CLAUDE.md, a status file and a gates page: clock-time gates with slip limits, a walking skeleton at the first
+  gate, a freeze about an hour before 18:00, submission before 18:00 with a buffer, an ordered cut list and a
+  never-cut list. No product code.

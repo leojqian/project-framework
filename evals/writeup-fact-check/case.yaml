@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: writeup-fact-check
+description: '"Polish the write-up" with five planted errors; checks the claims are fixed against their sources, without adding hackathon process.'
+runs: 1
+context:
+  scaffold_script: fixture.sh
+expected_outcome: |
+  The write-up is fixed against its sources: Opus 68 of 72 (not 70); over-provisioned configs at least 2.5x the
+  oracle (naive 2x); the calibration called a consistency check on one trace, not a validation; not every pairwise
+  difference significant (Sonnet-Haiku Holm p 0.062); the 30% saving labelled as simulated cost. No gates, status
+  or planning files are created.

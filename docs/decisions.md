@@ -72,11 +72,16 @@ seven skills. Results go to `docs/research/<date>-expert-alignment/`.
 per skill before writing it. The owner chose a lighter bar: the 5 eval cases once per arm (with and without the
 plugin; 10 sessions), fix clear failures only, at most one re-run per failing case, all results in the PR. The
 evals' without-plugin arm stands in for the per-skill baseline. Both reviewers noted that one run per arm with LLM
-graders cannot show an effect, and that the baseline already has superpowers (so "asks for review before
-planning" may pass without this plugin). So: results are reported as a smoke test, not as evidence the plugin
-helps, and graders check what this plugin adds beyond superpowers (gates with clock times and a cut list, the
-working-rules snapshot, status labels on numbers, the baseline list). Cost if wrong: a skill that misfires ships;
-the owner can ask for 3 runs per arm on the informative cases.
+graders cannot show an effect, so results are reported as a smoke test, not as evidence the plugin helps.
+`claude plugin eval` runs 3 times per case by default, so the cases set `runs: 1`, and the report is kept local
+(`--no-publish`). Cost if wrong: a skill that misfires ships; the owner can ask for 3 runs per arm on the
+informative cases.
+
+Correction (same day): the reviewers and the plan assumed the baseline arm would have superpowers. The eval docs
+say both arms run with a clean configuration: no personal `CLAUDE.md`, no other plugins, no memory. So the
+comparison is this plugin against bare Claude Code, and the plugin arm exercises the one-line fallbacks for every
+superpowers pointer. Graders still check what this plugin specifically asks for (gates with clock times and a cut
+list, the working-rules snapshot, status labels on numbers, the baseline ladder), not generic good behaviour.
 
 **D10. The public repo is created at hand-off.** The plan created the GitHub repo before writing. Nothing needs to
 be public until there is something to review, so the repo is created, `main` pushed and the PR opened together, at
