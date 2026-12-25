@@ -54,6 +54,9 @@ the right `SKILL.md` plus a dated case; a rule that did not help is softened or 
 [skills/project-retro/references/how-to-add-a-lesson.md](skills/project-retro/references/how-to-add-a-lesson.md).
 Bump the version in `.claude-plugin/plugin.json` and `marketplace.json` with each change.
 
+Skills and rules change only when the owner points out a problem or approves a proposed change. Claude proposes
+changes and does not make them on its own, even after a retro or a failing eval.
+
 ## Licence
 
 MIT.

@@ -35,7 +35,8 @@ At the end of each project or phase, and before the next freeze or kickoff, whil
    a backlog; not every lesson needs a fix. A user's personal preference goes to memory, not here.
 8. **Delete with the same care as you add.** A check that never fired may still guard against a rare failure; say
    which failure before removing it.
-9. **Open a PR to the framework** (`references/how-to-add-a-lesson.md`) and bump the version.
+9. **Propose, then wait.** Show the owner the chosen changes as proposals. Edit the framework and open a PR
+   (`references/how-to-add-a-lesson.md`) only after the owner approves, or for a problem the owner pointed out.
 
 ## Red flags
 | Thought | Reality |
@@ -44,3 +45,4 @@ At the end of each project or phase, and before the next freeze or kickoff, whil
 | "Let's add a rule for each lesson" | One or two changes that get made beat ten that don't. |
 | "I remember roughly when that happened" | Rebuild the timeline from the logs. Remembered times were wrong. |
 | "That rule never fired; delete it" | Name the failure it guards against first. |
+| "The fix is obvious; I'll edit the skill now" | Propose it. Skills and rules change only with the owner's approval. |

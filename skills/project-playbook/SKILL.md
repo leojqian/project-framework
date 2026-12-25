@@ -8,6 +8,9 @@ description: Use when starting a new project or a new phase of one (a product, t
 The entry point for a new project or phase, distilled from CapacityBench (see the README). The evidence for each
 rule is in `references/cases.md`.
 
+Steps are defaults, not limits: when a better approach fits, propose it. The owner can skip any step; note each
+skipped step in one line.
+
 ## Size it first
 | Size | Steps |
 |---|---|
@@ -54,3 +57,5 @@ branch; running the real path early; checks that can fail; a fact-check by a sec
 - A rule that must never be broken gets a check (a test, CI, a hook or a deny rule), not only a line of prose.
 - Paid resources: a cap and stop rule set well below the real limit (budgets only alert; billing lags by hours),
   a timeout on every job, and teardown after each session, automated where possible, then checked.
+- Change a skill, a rule or `AGENTS.md` only when the owner points out the problem or approves a proposed change.
+  Otherwise propose it, even after a retro or a failing eval.

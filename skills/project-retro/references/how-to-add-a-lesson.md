@@ -1,5 +1,7 @@
 # How to add a lesson to project-framework
 
+0. **Get the owner's approval first.** A skill, rule or template changes only when the owner pointed out the
+   problem or approved the proposed change. Until then it is a proposal; edit nothing.
 1. **Find the skill** whose moment the lesson belongs to: kickoff and working rules (`project-playbook`), idea and
    scope (`design-review`), anything going out (`pre-release-check`), the end (`project-retro`), a time-boxed
    event (`hackathon-playbook`), benchmark or eval design (`benchmark-design`), before a freeze

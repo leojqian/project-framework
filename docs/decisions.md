@@ -152,3 +152,13 @@ analyses; reporting every registered analysis. Corrected: BetterBench's criteria
 16.0% figure in "Measuring what Matters" is for uncertainty estimates or statistical tests; those checklists do
 not cover preregistration (Nosek et al. 2018 and OSF do); NeurIPS 2026's track is now Evaluations & Datasets.
 Source: `notes/benchmark-methodology.md`.
+
+**D18. Changes need the owner's approval; steps are defaults (2026-12-25).** Status: accepted. Context: the owner
+asked that "a fix or update to the skills or rules should only be made when pointed out and approved", and
+approved two lines proposed in reply. Decision: a skill, rule, template or `AGENTS.md` changes only when the owner
+points out the problem or approves a proposed change; Claude proposes and does not edit on its own, including after
+a retro or a failing eval (project-playbook working rules, project-retro step 9 and a red-flag row,
+how-to-add-a-lesson step 0, the `AGENTS.md` template, the README). The playbook also says steps are defaults, not
+limits, and that the owner can skip any step, with each skip noted in one line. Alternatives: let the retro edit
+skills directly (rejected by the owner). Cost if wrong: lessons wait for the owner's review, so fixes land later.
+

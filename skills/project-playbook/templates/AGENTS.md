@@ -69,5 +69,6 @@ on purpose, because an agent without the plugin reads only this file. Update it 
 - Every number that goes out is checked against the file that produced it by a second reader.
 - No secrets, keys or personal details in commits or logs.
 - A rule that must never be broken gets a check (test, CI, hook), not only a line here.
+- Change these rules only when the owner points out the problem or approves a proposed change; otherwise propose.
 - Paid resources: a cap and stop rule well below the real limit, a timeout on every job, and teardown checked
   after each session.
