@@ -1,7 +1,8 @@
 # Overclaim patterns
 
-Each was written by a careful author (often an AI session) and caught by a second reader. Search the text for
-these before release.
+The first nine were written by a careful author (often an AI session) on CapacityBench and caught by a second
+reader; the last four are patterns from published research on overclaiming. Search the text for them before
+release.
 
 | Pattern | Example | Write instead |
 |---|---|---|
@@ -12,8 +13,12 @@ these before release.
 | A sequence claim with an exception | "frozen before any scored run" (a 6-task pilot was scored first) | "before the full run; a 6-task pilot came first" |
 | A cause for an observation | "the near-optimal configs break first because they have no slack" | "one untested reading is …" |
 | A hand-made number presented as generated | a headline typed after the run | "written by hand from the generated numbers" |
-| A post-freeze or post-hoc result in the main table | a model added after the freeze, in the same p-value family | a separate table and family, labelled |
+| A post-freeze or post-hoc result in the main table | a model added after the freeze, in the same p-value family | a separate table, labelled exploratory, without confirmatory p-values |
 | A dropped qualifier | "the agent beats the heuristic" | "beats the heuristic, which passes 2 of 24 tasks" |
+| Speculation presented as explanation (Lipton & Steinhardt 2018) | "the model fails because it cannot plan ahead" | "one possible reason, not tested here, is …" |
+| A gain not traced to its cause | "our method improves the score by 0.1" (with three changes made at once) | an ablation, or "the combined changes" |
+| Anthropomorphic or suitcase words | "the agent understands", "reasons", "human-level" | the measured behaviour, in plain terms |
+| Spin around a null result (Boutron & Ravaud 2018) | a conclusion that leads with a secondary or subgroup result | the primary result first, as measured |
 
 Also check:
 - Numbers that appear in more than one file agree.

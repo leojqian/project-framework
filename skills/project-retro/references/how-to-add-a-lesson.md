@@ -10,11 +10,14 @@
    (a public file and section, or "<project> team retro, <date>").
 4. **Tag the evidence:** "(one project)" if only one project backs it. Remove the tag when a second project or a
    cited expert source backs it.
-5. **If the lesson contradicts a rule,** change or delete the rule. Do not keep both.
-6. **If it changes a working rule,** update the snapshot in `skills/project-playbook/templates/AGENTS.md` and bump
+5. **If the lesson contradicts a rule,** change or delete the rule; do not keep both (one project). Before
+   deleting, name the failure the rule guards against.
+6. **At the next retro,** check whether this change was made and whether it helped, and record the answer in the
+   same case entry.
+7. **If it changes a working rule,** update the snapshot in `skills/project-playbook/templates/AGENTS.md` and bump
    its version line. Existing projects keep their own snapshot.
-7. **Log it** in the framework's `docs/decisions.md`.
-8. **Bump** the version in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, so
+8. **Log it** in the framework's `docs/decisions.md`.
+9. **Bump** the version in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, so
    `claude plugin update` picks it up.
-9. **Keep the repo public-safe:** roles, not names; no emails, local paths or keys.
-10. **Open a PR.**
+10. **Keep the repo public-safe:** roles, not names; no emails, local paths or keys.
+11. **Open a PR.**

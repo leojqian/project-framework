@@ -19,21 +19,27 @@ run, each becomes a post-hoc patch or an admission. The cases are in `references
    verdict. Name the primary mode and analysis, not just the comparison.
 2. **The unit of inference:** what was randomised or sampled. Intervals resample that unit (tasks or task
    clusters, not repeated runs of the same task).
-3. **Tests and corrections named in advance,** with the family each test belongs to.
+3. **Tests and corrections named in advance,** with the family each test belongs to. Compare models on paired,
+   per-task differences. Fix the smallest effect that would matter, so each verdict can be "effect",
+   "equivalent" or "inconclusive".
 4. **Power:** the smallest effect each test can detect at your sample size. A test that cannot fail is labelled a
    sanity check, not evidence.
-5. **Exclusions, reruns and missing data as rules in code,** with a cap on harness errors.
+5. **Exclusions, reruns, missing data and when to stop collecting,** as rules in code, with a cap on harness
+   errors.
 6. **What was seen before registering:** pilots, earlier versions, tuned constants, and anything "seen and not
-   used".
+   used", graded from "no data seen" to "data analysed".
 7. **Freeze:** commit, tag, record the sha256 of the frozen files, and timestamp it outside git (for example on
    OSF), because a tag can be moved.
-8. **After the freeze,** every change goes in a deviations table: date, change, reason, and whether any score
-   informed it.
+8. **After the freeze,** every change goes in a deviations table (date, type, the original wording, the change,
+   reason, effect on the reader, and whether any score informed it), plus a list of unplanned analyses. Report
+   every registered analysis, including those that came out against you. Results added after the freeze are
+   exploratory: their own table, with intervals, and no confirmatory p-values.
 
 ## Part B: audit before the tag
-1. **A fresh reviewer audits the design and the preregistration itself** against named checklists (the Agentic
-   Benchmark Checklist, BetterBench, "Measuring what Matters", the venue's call) and against the complaints that
-   recur in public reviews of similar work. The audit reads the code, not only the docs.
+1. **A fresh reviewer audits the design** against named checklists (the Agentic Benchmark Checklist,
+   BetterBench, "Measuring what Matters", the venue's call), **and the preregistration** against preregistration
+   guidance (Nosek et al. 2018, the OSF templates), plus the complaints that recur in public reviews of similar
+   work. The audit reads the code, not only the docs.
 2. **Rank the holes** by the chance a reviewer raises each times its severity, stated as judgement. Tag each
    "must fix before the freeze" or not.
 3. **Reconcile conflicting numbers** in the notes before acting on them.

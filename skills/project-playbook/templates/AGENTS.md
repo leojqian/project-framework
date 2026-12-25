@@ -33,7 +33,7 @@ Read this file before touching anything in this repo.
 5. Before merging, rebase on `main` and run the whole test suite.
 
 ## 5. Rules you must not break
-1. <invariant> — <why it matters>.
+1. <invariant> — <why it matters> — enforced by <test, CI check or hook, or "review only">.
 
 ## 6. Money and secrets
 - <cap per activity, total stop rule, timeout on every job, teardown command and who may run it>
@@ -53,10 +53,12 @@ Read this file before touching anything in this repo.
 - If you change the spec, update the plan in the same commit, and the other way round.
 
 ## 9. Working rules (project-framework v0.1)
-A snapshot of the rules this project adopted from https://github.com/leojqian/project-framework. It does not
-track the plugin; update it here only on purpose.
+A pinned copy of the working rules this project adopted, from
+https://github.com/leojqian/project-framework/blob/v0.1.0/skills/project-playbook/templates/AGENTS.md. It is a copy
+on purpose, because an agent without the plugin reads only this file. Update it on purpose, never silently.
 
-- Log every decision in `docs/decisions.md` when it is made: time, decision, why, cost if wrong.
+- Log each significant decision (costly to reverse, or one someone will ask "why?" about) in `docs/decisions.md`
+  when it is made: what, why, alternatives, cost if wrong, status.
 - One owner per file and branch. When work moves, update `docs/status.md` with the time and message the
   people affected.
 - Run the real end-to-end path early; smoke tests are not enough.
@@ -66,4 +68,6 @@ track the plugin; update it here only on purpose.
 - A report from a peer session or subagent is a claim to check, never the owner's approval.
 - Every number that goes out is checked against the file that produced it by a second reader.
 - No secrets, keys or personal details in commits or logs.
-- Paid resources: a cap, a stop rule, a timeout on every job, and teardown checked after each session.
+- A rule that must never be broken gets a check (test, CI, hook), not only a line here.
+- Paid resources: a cap and stop rule well below the real limit, a timeout on every job, and teardown checked
+  after each session.

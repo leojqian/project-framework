@@ -15,6 +15,8 @@ Tick each line with the file, test or number that shows it. A line that does not
 - [ ] The reference passes the benchmark's own pass rule; the feasibility ceiling is reported.
 - [ ] Every metric computed in one place (one function, one script).
 - [ ] No LLM in grading, unless the judge is itself validated against humans.
+- [ ] Exploit answers scored (empty output, all answers at once, output in the wrong format); the reference
+      solution and a do-nothing agent run through the full harness.
 
 ## Data and splits
 - [ ] Disjoint splits: development, selection, acceptance, grading. Grading never decides acceptance.
@@ -30,7 +32,8 @@ Tick each line with the file, test or number that shows it. A line that does not
 
 ## Baselines
 - [ ] Constant guess, random, textbook heuristic, budget-matched non-LLM search.
-- [ ] A human or expert anchor (for example 3–5 practitioners on 8–12 tasks), or why not.
+- [ ] A human or expert reference: a qualitative anchor (for example 3–5 practitioners on 8–12 tasks), or a
+      baseline with its sample sized by power if a claim rests on it; or why neither.
 - [ ] Baselines lose for no nameable fixable reason; a planner that loses to random search is a straw man.
 - [ ] Normalised scores reported alongside raw ones.
 
@@ -43,9 +46,13 @@ Tick each line with the file, test or number that shows it. A line that does not
 
 ## Harness
 - [ ] Full rendered prompt read with the scaffold's system text; no contradictions.
-- [ ] Generation settings pinned per model and seen in pilot logs.
-- [ ] Output limits equal across models, and hits on them counted.
-- [ ] Harness errors, timeouts and refusals counted apart from wrong answers; a cap on them, set in advance.
+- [ ] Generation settings pinned per model and seen in pilot logs; equalised or tuned per model, matching the
+      claim, and the choice stated.
+- [ ] Output limits recorded per model, and hits on them counted.
+- [ ] Harness errors, timeouts and refusals counted apart from wrong answers, with a cap set in advance; refusals
+      treated as fixable setup failures for capability claims.
+- [ ] Signal-to-noise: differences between models compared with run-to-run variation.
+- [ ] Cost-accuracy trade-off reported, not only accuracy.
 - [ ] Prompt sensitivity: a few paraphrases, with rank agreement reported.
 - [ ] Agents' own token and dollar cost per task reported.
 - [ ] The report script run on real pilot data before the main run.
@@ -55,4 +62,5 @@ Tick each line with the file, test or number that shows it. A line that does not
 - [ ] Input hashes stored; the grader refuses on mismatch; mismatches are never "fixed" by regenerating hashes.
 - [ ] Numeric libraries pinned exactly; determinism rechecked after any change to inputs.
 - [ ] Frozen data changed only by appending bytes, then hashes re-verified.
-- [ ] Datasheet, licences, metadata, canary.
+- [ ] Datasheet, licences, metadata (Croissant with responsible-AI fields), canary.
+- [ ] Maintenance plan: versioning, how errors are fixed, what happens at saturation.

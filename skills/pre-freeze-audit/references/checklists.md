@@ -5,12 +5,17 @@ and the venue's call, and these sources.
 
 ## Published checklists
 - **Agentic Benchmark Checklist (ABC)** — task validity, outcome validity and reporting for agent benchmarks.
-- **BetterBench** — 46 criteria across a benchmark's design, implementation, documentation, maintenance and
-  retirement.
+- **BetterBench** — 46 criteria across a benchmark's design, implementation, documentation and maintenance
+  (retirement is named as a stage, without criteria).
 - **"Measuring what Matters"** — recommendations from a review of 445 LLM benchmarks on construct validity
-  (in that review only 16.0% used any statistical test).
-- **The venue's own requirements** — for a datasets and benchmarks track: hosting, licence, metadata (for example
-  Croissant with responsible-AI fields), datasheet, code.
+  (in that review only 16.0% reported uncertainty estimates or statistical tests).
+- **The venue's own requirements** — for NeurIPS 2026's Evaluations & Datasets track (formerly Datasets and
+  Benchmarks): hosting, licence, Croissant metadata with its responsible-AI fields (mandatory for datasets),
+  datasheet, code; reviewers are asked about item selection, saturation, whether another team could rerun it,
+  and statistical soundness.
+- **For the preregistration itself** — Nosek et al. 2018 ("The preregistration revolution"), the OSF
+  preregistration templates, and Willroth & Atherton on reporting deviations. The three benchmark checklists do
+  not cover preregistration.
 
 ## Recurring reviewer complaints
 Collect 20–30 public reviews of similar papers (OpenReview) and list the complaints that recur. For CapacityBench

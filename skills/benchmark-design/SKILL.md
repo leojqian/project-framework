@@ -18,6 +18,8 @@ and the cases in `references/cases.md`.
 - **A reference you can trust.** Where an optimum is computable, prove the search's bound and test that the
   pruned search equals the exhaustive one. Break the code on purpose to see each test fail.
 - **The reference passes your own pass rule.** Report the feasibility ceiling where it does not.
+- **Attack the grader:** score exploit answers (empty output, every possible answer at once), and run the
+  reference solution and a do-nothing agent through the full harness.
 
 ## Data
 - **Disjoint splits by role:** development (what the agent may probe), selection, acceptance, grading. Grading
@@ -32,27 +34,33 @@ and the cases in `references/cases.md`.
   guessable.
 
 ## Baselines
-- **A competitive ladder:** a constant guess, random, a textbook heuristic, a budget-matched non-LLM search, and a
-  human or expert anchor where feasible. Publish them and report normalised scores.
+- **A competitive ladder:** a constant guess, random, a textbook heuristic and a budget-matched non-LLM search.
+  Publish them and report normalised scores.
+- **A human reference:** a few practitioners give a qualitative anchor; a human baseline that a claim rests on
+  needs a sample sized by power.
 
 ## Robustness
 - **Measure the inputs the conclusions rest on early,** and test how the conclusions shift when the model's
   assumptions shift, before the freeze.
 - **Size a validation before paying for it.** One trace can pass a criterion and still be uninformative.
 - **Exact-optimum scoring rewards precision over safety margin;** consider grading under a range of conditions.
+- **Check signal against noise:** model differences should exceed run-to-run variation.
 
 ## Harness
 - **Read the full rendered prompt with the scaffold's text** for contradictions.
-- **Pin generation settings** (temperature, effort, output limits), equalise them across models, and check in a
-  pilot that they reach the API.
-- **Count harness errors apart from model failures.**
-- **Report the agents' own cost:** tokens and dollars per task.
+- **Pin and record generation settings** (temperature, effort, output limits) and check in a pilot that they
+  reach the API. Equalise them, or tune each model's setup, according to what the score claims (a fixed protocol
+  or each model's best effort), and say which.
+- **Count harness errors and refusals apart from wrong answers;** for a capability claim, treat refusals as setup
+  failures to fix.
+- **Report the agents' own cost** (tokens and dollars per task) and the cost-accuracy trade-off.
 
 ## Reproducibility
 - Seeded randomness, hashed inputs, pinned numeric libraries, byte-identical regeneration, and a grader that
-  refuses on a hash mismatch. Say what reproduces exactly and what only in distribution.
+  refuses on a hash mismatch (one project). Say what reproduces exactly and what only in distribution.
 
 ## Release
-Datasheet, licences, metadata and a canary (`pre-release-check` Part B).
+Datasheet, licences, metadata (Croissant with its responsible-AI fields), a canary, and a maintenance plan:
+versions, and what happens when the benchmark saturates (`pre-release-check` Part B).
 
 Before the freeze: `pre-freeze-audit`.

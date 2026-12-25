@@ -10,10 +10,13 @@ Your seat: <the person who will use or judge it | a domain expert in <field> | a
 Proposal:
 <one paragraph>
 
+Appetite: <how much time or money this is worth>. Not doing: <cases it will not cover>.
+Success judged by: <criteria>. We would stop if: <stop condition>.
 Constraints: <deadline, budget, team size, what must not change>
 Brief or rubric (if judged or sold): <text or link>
 
 Answer in under 500 words, in this order:
+0. Premortem: imagine it is a year from now and this project failed. List every reason you can think of.
 1. The weakest assumption, and what happens to the results if it is wrong.
 2. What would make the results meaningless even if everything runs.
 3. The closest prior work you know of, and what in this proposal is actually new.

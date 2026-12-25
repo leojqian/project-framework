@@ -5,38 +5,42 @@ description: Use when a project, phase, event, release or study has ended or a m
 
 # Project retro
 
-Turn what happened into changed practice, not a list of feelings. A lesson that does not change a rule, a
-template or a check is not finished. The cases are in `references/cases.md`.
+Find out why what happened differed from what was meant to happen, then change a few things that will matter
+next time. The cases are in `references/cases.md`; the expert sources are in the framework's
+`docs/research/2026-12-25-expert-alignment/`.
 
 ## When
-At the end of each project or phase, and before the next freeze or kickoff, while the fixes are still cheap.
-"Fixes are only cheap before the freeze; after the run, every one becomes a post-hoc patch or an admission."
+At the end of each project or phase, and before the next freeze or kickoff, while fixes are still cheap.
 
 ## Steps
-1. **Rebuild the timeline from records,** not memory: `docs/decisions.md`, `git log`, gate outcomes, the status
-   file. Times and numbers come from those files.
-2. **List lessons, each with evidence:** date, number, file. About the process, never about a person; use roles.
-3. **Also list:**
+1. **What was supposed to happen:** the goal, the plan and the rules set in advance, from the spec and
+   `docs/decisions.md`.
+2. **What happened:** rebuild the timeline from records (`docs/decisions.md`, `git log`, gate outcomes, the
+   status file), not memory.
+3. **Why they differed,** about the process, never about a person; use roles. List as well:
+   - what went well and should be kept, and why it worked;
    - planned checks that never ran (they are the next reviewer's first objections);
    - budget planned against spent, and what the unspent part could have bought;
    - rules that did not help or got in the way;
-   - which limitation is really the main finding.
-4. **Get a second view.** Ask the owner, or a fresh subagent given the timeline, which lessons matter most.
-   Mark your own ranking as yours until the owner confirms it.
-5. **Turn each lesson into one change:**
-   - a rule line in the right skill, plus a dated entry in that skill's `references/cases.md`;
-   - or a softened or deleted rule, with the case that showed it did not help;
-   - or a template or checklist line;
-   - a user's personal preference goes to memory, not to this framework.
-6. **Mark the evidence:** a rule backed only by one project is tagged "(one project)" until a second project or
-   an expert source backs it.
-7. **Open a PR to the framework** (`references/how-to-add-a-lesson.md`) and bump the version in
-   `.claude-plugin/plugin.json`.
+   - which limitation is really the main finding (one project).
+4. **Guard against hindsight.** Judge each decision by what was known when it was made, not by how it turned out.
+   A success does not show which rules caused it, and a second success does not either; a failure that a rule
+   would have prevented is stronger evidence.
+5. **Check the last retro's changes:** were they made, and did they help? This is how a "(one project)" rule earns
+   or loses its place.
+6. **Get a second view.** The owner, or a fresh subagent given the timeline, ranks the lessons. Mark your own
+   ranking as yours until the owner confirms it.
+7. **Choose one or two changes,** the ones that matter most, each with an owner and a date. Each is a rule line
+   plus a dated case, a softened or deleted rule, or a template line. The other lessons go into the cases file as
+   a backlog; not every lesson needs a fix. A user's personal preference goes to memory, not here.
+8. **Delete with the same care as you add.** A check that never fired may still guard against a rare failure; say
+   which failure before removing it.
+9. **Open a PR to the framework** (`references/how-to-add-a-lesson.md`) and bump the version.
 
 ## Red flags
 | Thought | Reality |
 |---|---|
 | "We won, so everything we did worked" | One result cannot show which rules caused it. Tag single-project rules. |
-| "Let's add a rule for each lesson" | Remove the rules that did not help too, or the framework only grows. |
+| "Let's add a rule for each lesson" | One or two changes that get made beat ten that don't. |
 | "I remember roughly when that happened" | Rebuild the timeline from the logs. Remembered times were wrong. |
-| "The retro can wait until after v2 ships" | Then its fixes arrive as post-hoc patches. |
+| "That rule never fired; delete it" | Name the failure it guards against first. |

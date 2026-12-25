@@ -1,6 +1,7 @@
 # Preregistration: <study>
 
 Written <date>, before <the scored run>. Seen before writing: <pilots, earlier versions, tuned constants>.
+Data status: <no data collected | collected, not seen | seen, not analysed | analysed>.
 Replaces: <earlier draft, if any>.
 
 ## 1. Construct and scope
@@ -20,8 +21,9 @@ Replaces: <earlier draft, if any>.
 Decision rule: `<script>` reads the results and prints each verdict: confirmed / significant against prediction /
 not confirmed / not testable.
 
-## 4. Power
-<Minimum detectable effect per test at the planned sample, across plausible within-cluster correlation.>
+## 4. Power and the smallest effect of interest
+<Minimum detectable effect per test at the planned sample, across plausible within-cluster correlation. The
+smallest effect that would matter, and why; verdicts are effect / equivalent / inconclusive.>
 
 ## 5. Baselines and tuned constants
 <Each baseline and constant, where it was fitted, and anything seen and not used.>
@@ -29,8 +31,9 @@ not confirmed / not testable.
 ## 6. Secondary, exploratory and sensitivity analyses
 <Labelled as such; not used to decide the confirmatory verdicts.>
 
-## 7. Exclusions, reruns and missing data
-<Rules as code: what counts as a harness error, rerun count, exclusion cap, scoring of missing values.>
+## 7. Exclusions, reruns, missing data and stopping
+<Rules as code: what counts as a harness error, rerun count, exclusion cap, scoring of missing values, and when
+data collection stops.>
 
 ## 8. Analysis commands
 ```bash
@@ -44,5 +47,9 @@ not confirmed / not testable.
 <What reproduces exactly and what only in distribution; known threats.>
 
 ## Deviations
-| Date | Change | Reason | Did any score inform it? |
+| Date | Type | Original wording | Change | Reason | Effect on the reader | Did any score inform it? |
+|---|---|---|---|---|---|---|
+
+## Unplanned analyses
+| Date | Analysis | Why | Where reported (exploratory) |
 |---|---|---|---|

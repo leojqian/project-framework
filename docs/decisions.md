@@ -86,3 +86,69 @@ list, the working-rules snapshot, status labels on numbers, the baseline ladder)
 **D10. The public repo is created at hand-off.** The plan created the GitHub repo before writing. Nothing needs to
 be public until there is something to review, so the repo is created, `main` pushed and the PR opened together, at
 hand-off, under one go-ahead from the owner.
+
+## 2026-12-25 (after the expert-alignment round)
+
+The round is in [docs/research/2026-12-25-expert-alignment/](research/2026-12-25-expert-alignment/README.md). Five
+researchers classified 332 rules: 155 agree with expert guidance, 117 partly agree, 4 conflict, 56 rest on
+CapacityBench alone. Each change below cites the notes file that sources it.
+
+**D11. Retros make one or two changes, not one per lesson.** Conflict: `project-retro` turned every lesson into a
+rule change; Derby & Larsen limit a retro to one or two changes, and Etsy treats fixes as optional. Now: pick one
+or two changes with an owner and a date; the rest go to the cases file as a backlog. Added from the same notes:
+start from "what was supposed to happen" (after-action reviews), list what to keep and why it worked, guard
+against hindsight and outcome bias, check at the next retro whether earlier changes were made and helped (the only
+way a "(one project)" rule earns its place), and name the failure a rule guards against before deleting it.
+Source: `notes/idea-vetting-and-retros.md`.
+
+**D12. Design review adds a premortem and shows the owner rejected findings.** Partial agreement: reviewers were
+asked for "the weakest assumption"; Klein's premortem asks them to imagine the project failed and list every
+reason. The author could reject findings alone; RFC 7282 says every objection is addressed and someone other than
+the advocate judges. Now: a premortem question, the appetite, non-goals, success and stop criteria in the
+proposal, rejected and deferred findings shown to the owner, a person or a different model as one reviewer when
+the stakes are high, and an explicit skip for small, obvious work. Kept, ours only: 2–3 reviewers (no source gives
+a number). Source: `notes/idea-vetting-and-retros.md`.
+
+**D13. Release fixes.** Conflict: the container example mounted the working tree, so it was not a fresh-clone test.
+Now it clones inside a container pinned to a patch version. Also: `reproduce.sh` uses `mktemp` and shows a
+tolerance comparison for floating point; secret scanning uses `gitleaks git`/`gitleaks dir` plus host push
+protection; a found key is revoked first; the README maps claims to commands; stochastic results report spread
+and release prompts and outputs; papers get a DOI; starred minimum items for small projects; four published
+overclaim patterns added; post-freeze results are exploratory without confirmatory p-values. Rules backed only by
+our own cases are tagged "(one project)". Source: `notes/verification-and-release.md`.
+
+**D14. The working-rules copy in `AGENTS.md` stays, pinned.** Conflict: Google's documentation guidance says to
+link to a process rather than copy it. Kept, because a teammate's agent without the plugin reads only `AGENTS.md`;
+a link it never follows would not reach it. The copy now names its version and links to that version's file.
+Cost if wrong: copies drift from the plugin; the version line makes the drift visible. Source:
+`notes/docs-and-coordination.md`.
+
+**D15. Docs and coordination changes.** Decision-log entries gain status, supersession and alternatives, and only
+significant decisions are logged (ADR practice). Rules that must never break get a check (test, CI, hook, deny
+rule), not only prose, and `AGENTS.md` stays short (current Claude Code guidance). Budget stops sit well below the
+real limit because cloud budgets only alert and billing lags by hours. "Owner" means the accountable reviewer
+(`CODEOWNERS` on teams). Cut lists gain a won't-do list and a cap of about 60% of the time on must-haves (MoSCoW).
+Subagent briefs name objective, output format, sources and limits; after two failed corrections, start over. A
+solo project skips the spec and design review when the work is unambiguous. Not adopted: committing straight to
+trunk on very small teams, because the owner's global rule requires a PR for every change. Source:
+`notes/docs-and-coordination.md`.
+
+**D16. Hackathon changes.** The submission entry is created early and kept updated (Devfolio, MLH), with the final
+submission still 15 minutes early (one project). The video and live demo open with what the project does and show
+it working; a live-demo section adds a 2-minute script, prepared answers, a timed dry run and a recorded fallback.
+Pre-event work, reused code and AI use are declared where the rules ask, and commits are small from the start
+(some events reject single-commit repos). Ideas are also scored on the team's existing skills and given a one-line
+identity. Eval entries show baselines, uncertainty and limitations. "Fewer repeats" keeps enough runs to report
+uncertainty. Source: `notes/hackathons.md`.
+
+**D17. Benchmark and statistics changes.** Generation settings are equalised or tuned per model according to what
+the score claims (METR and AISI tune; HELM equalises), and the choice is stated. Refusals are counted apart and,
+for capability claims, treated as setup failures. The 3–5-practitioner human reference is a qualitative anchor;
+a human baseline a claim rests on is sized by power. Added: grader exploit tests and the reference and a
+do-nothing agent through the harness; signal-to-noise; the cost-accuracy trade-off; a maintenance plan; paired
+per-task comparisons; small-sample intervals; a smallest effect of interest with effect / equivalent /
+inconclusive verdicts; a stopping rule; a graded data-seen status; a fuller deviations table plus unplanned
+analyses; reporting every registered analysis. Corrected: BetterBench's criteria do not cover retirement; the
+16.0% figure in "Measuring what Matters" is for uncertainty estimates or statistical tests; those checklists do
+not cover preregistration (Nosek et al. 2018 and OSF do); NeurIPS 2026's track is now Evaluations & Datasets.
+Source: `notes/benchmark-methodology.md`.
