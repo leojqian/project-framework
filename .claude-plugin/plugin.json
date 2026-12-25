@@ -1,0 +1,20 @@
+{
+  "name": "project-framework",
+  "description": "A playbook for starting and running projects well: independent design review, a docs change log, decision rules set in advance, a fact-check before release, and a retro. Add-ons for hackathons and for research and benchmark work. Distilled from CapacityBench.",
+  "version": "0.1.0",
+  "author": {
+    "name": "leojqian"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/leojqian/project-framework",
+  "keywords": ["project", "playbook", "hackathon", "research", "benchmark", "retro", "process"],
+  "skills": [
+    "./skills/project-playbook",
+    "./skills/design-review",
+    "./skills/pre-release-check",
+    "./skills/project-retro",
+    "./skills/hackathon-playbook",
+    "./skills/benchmark-design",
+    "./skills/pre-freeze-audit"
+  ]
+}
