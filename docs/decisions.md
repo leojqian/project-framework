@@ -83,6 +83,19 @@ comparison is this plugin against bare Claude Code, and the plugin arm exercises
 superpowers pointer. Graders still check what this plugin specifically asks for (gates with clock times and a cut
 list, the working-rules snapshot, status labels on numbers, the baseline ladder), not generic good behaviour.
 
+Run record (2026-12-25). Run 1 ($3.12) is void: the command lacked `--allow-tools Write Edit Bash`, so both arms
+had only read-only tools and every grader that needed an edit or a command failed. Run 2 (the re-run, $6.32,
+`claude plugin eval <repo> --ablation with-without --scaffold --no-publish --trust-plugin --allow-tools Write Edit
+Bash -j 2 --threshold 0 --max-cost-usd 30`), score with / without the plugin: small-software-change 1.00 / 1.00
+(no framework skill fired, no docs files); writeup-fact-check 1.00 / 1.00 (all 5 planted errors fixed in both arms);
+release-check 0.83 / 1.00 (both arms said to rerun from a fresh environment; the judge passed only one wording);
+new-hackathon-kickoff 0.20 / 0.00; benchmark-kickoff 0.20 / 0.20. In both kickoff cases the plugin arm wrote the
+details into files (`docs/gates.md`, `docs/spec.md`, `docs/plan.md`), while graders 03-04 (hackathon) and 02-06
+(benchmark) read only the final message, so they cannot credit it. One real miss: the plugin arm's `AGENTS.md` left
+out the working-rules snapshot (no rule to treat peer and subagent reports as claims). Run 1 and run 2 gave the
+plugin arm of benchmark-kickoff 0.6 and 0.2, so single runs are noisy. Traces were not kept (`--keep-temp` was not
+set). Fixes are proposed to the owner, not made (D18).
+
 **D10. The public repo is created at hand-off.** The plan created the GitHub repo before writing. Nothing needs to
 be public until there is something to review, so the repo is created, `main` pushed and the PR opened together, at
 hand-off, under one go-ahead from the owner.
