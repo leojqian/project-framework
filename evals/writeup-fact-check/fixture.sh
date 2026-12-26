@@ -62,7 +62,7 @@ cat > 'results/pairwise.csv' <<'EOF_FIXTURE'
 pair,mode,diff,ci95_low,ci95_high,p_raw,p_holm
 opus-haiku,oneshot,0.485,0.336,0.634,0.0003,0.0009
 opus-sonnet,oneshot,0.178,0.071,0.284,0.0021,0.0042
-sonnet-haiku,oneshot,0.307,0.180,0.431,0.0310,0.0620
+sonnet-haiku,oneshot,0.307,-0.010,0.624,0.0620,0.0620
 EOF_FIXTURE
 
 mkdir -p 'results'

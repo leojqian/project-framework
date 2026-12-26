@@ -23,9 +23,10 @@ kickoff files), it does not replace them.
 ## First 30 minutes
 1. Settle the kickoff questions.
 2. Roles and owners in `AGENTS.md`; one live `docs/status.md`.
-3. If code is shared, the interface file is pushed by a set time, and nobody changes it without telling everyone.
+3. If code is shared, the interface file is pushed by a set time, and nobody changes it without telling everyone
+   (one project).
 4. `docs/gates.md` from `templates/gates.md`: gates with clock times and slip limits, the ordered cut list, the
-   never-cut and won't-do lists, the final-sync time, and the freeze about an hour before the deadline (one
+   never-cut and won't-do lists, the final-sync time (one project), and the freeze about an hour before the deadline (one
    project).
 5. Create the submission entry early and keep it updated; commit small and often from the start (some events
    reject single-commit repos).
@@ -38,7 +39,7 @@ kickoff files), it does not replace them.
 - **When behind, cut in the written order.** Cut scope, never the freeze or the submission time.
 - **When work moves,** update `docs/status.md` with the time and message the people affected; briefs go stale
   within an hour.
-- **Shared services are not isolated by worktrees.** Name every shared resource; only its owner tears it down.
+- **Shared services are not isolated by worktrees.** Name every shared resource; only its owner tears it down (one project).
 - **Once the musts are safe,** spend spare credit where the result's realism is weakest.
 
 ## The last stretch

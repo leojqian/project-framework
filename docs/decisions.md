@@ -92,8 +92,10 @@ release-check 0.83 / 1.00 (both arms said to rerun from a fresh environment; the
 new-hackathon-kickoff 0.20 / 0.00; benchmark-kickoff 0.20 / 0.20. In both kickoff cases the plugin arm wrote the
 details into files (`docs/gates.md`, `docs/spec.md`, `docs/plan.md`), while graders 03-04 (hackathon) and 02-06
 (benchmark) read only the final message, so they cannot credit it. One real miss: the plugin arm's `AGENTS.md` left
-out the working-rules snapshot (no rule to treat peer and subagent reports as claims). Run 1 and run 2 gave the
-plugin arm of benchmark-kickoff 0.6 and 0.2, so single runs are noisy. Traces were not kept (`--keep-temp` was not
+out the working-rules snapshot (no rule to treat peer and subagent reports as claims). Run 1 gave the plugin arm
+of benchmark-kickoff 0.6 and run 2 gave 0.2. That gap has a known cause: in run 1 nothing could be written to
+files, so the details sat in the final message the graders read. It is not evidence of run-to-run noise; split
+judge votes (for example PASS FAIL PASS) are the only noise seen (corrected after code review, 2026-12-26). Traces were not kept (`--keep-temp` was not
 set). Fixes are proposed to the owner, not made (D18).
 
 Run 3 (2026-12-25, after fixes A and B in D19; a check of the fixes, not a clean test; `--keep-temp`; the two
@@ -220,4 +222,26 @@ section 6), must-never rules get a check (section 5's format), and "a peer repor
 section 9 as copied. (3) The shorthand table and the "Ignore" line are optional. (4) hackathon-playbook says to
 run project-playbook first if it has not run. Evidence: one project and three eval runs. Cost if wrong: a dropped
 rule is missed in a project whose agents lack the plugin.
+
+**D21. Code-review fixes before merge (2026-12-26).** Status: accepted (the owner approved fixing what the review
+found). `/code-review` on PR #1 returned 15 findings; 14 were fixed:
+- the writeup-fact-check fixture's Holm values were inconsistent (Sonnet-Haiku raw p is now 0.062 and its interval
+  includes 0);
+- the release-check fixture assembles its planted key at run time, so scanners run on this repo do not flag it;
+- the review-before-plan grader matches a reviewer subagent and plan files at the repo root or in `docs/`;
+- the bug-fix grader no longer requires collapsing hyphens;
+- `evals/README.md` gives the full command, including `--allow-tools`;
+- the solo row of the size table now includes steps 4 and 5;
+- the `AGENTS.md` template reads `docs/status.md` only on a team;
+- "(one project)" is lifted by an expert source or evidence that a rule prevented a failure, not by a second
+  success (this supersedes the lifting rule in D7);
+- four more single-project rules are tagged, and the README says not all are tagged yet;
+- the README states the word counts as they are;
+- framework edits happen in a clone, never the plugin cache;
+- releases are tagged after merge;
+- the D9 claim that single runs are noisy is corrected;
+- `reproduce.sh` checks the interpreter, prints what differs and removes its temporary output on success.
+
+Declined: removing the `skills` list from `plugin.json`, because the install test in a temporary `HOME` lists the 7
+skills once each. The grader and fixture changes were not re-run.
 

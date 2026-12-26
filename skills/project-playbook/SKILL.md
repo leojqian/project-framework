@@ -15,7 +15,7 @@ skipped step in one line.
 | Size | Steps |
 |---|---|
 | A change inside an established project | none: follow that project's `AGENTS.md` |
-| A solo project or phase | 1–3, 6–9; skip 2–3 when the problem and solution are unambiguous |
+| A solo project or phase | 1–9; skip 2–3 when the problem and solution are unambiguous |
 | A team project, hackathon or study | all, plus its add-on |
 
 ## Steps

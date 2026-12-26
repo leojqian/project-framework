@@ -27,7 +27,7 @@ Only if the docs use project-specific labels; otherwise delete this section.
 | <role> | _(fill in at kickoff)_ | <files, tasks> |
 
 ## 4. How to pick up a task
-1. Check what is done: pull `main` and read `git log --oneline main` and `docs/status.md`.
+1. Check what is done: pull `main` and read `git log --oneline main` and, on a team, `docs/status.md`.
 2. Work in your own worktree, on a branch named `<convention>`.
 3. Follow the plan's steps in order: write the test, watch it fail, implement, watch it pass.
 4. If the plan is wrong or unclear, make the smallest choice consistent with the spec, write

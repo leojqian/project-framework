@@ -6,8 +6,10 @@ back. Add-ons cover hackathons and research or benchmark work.
 
 It is distilled from [CapacityBench](https://github.com/leojqian/CapacityBench), which won the Systems track at
 the Cornell Frontier AI Evals Hackathon (2026-12-05), and from its follow-up research. That is one project, so
-rules backed only by it are tagged "(one project)" until another project or an expert source backs them. The
-evidence behind every rule is in each skill's `references/cases.md`.
+rules backed only by it are tagged "(one project)" until an expert source backs them or a later project shows they
+prevented a failure. Not every such rule is tagged yet: the 56 rules with no outside source are listed in
+`docs/research/2026-12-25-expert-alignment/notes/`. The evidence behind every rule is in each skill's
+`references/cases.md`.
 
 ## Install
 
@@ -40,7 +42,8 @@ In a session they are namespaced, for example `project-framework:project-playboo
 
 ## How it is organised
 
-- Each `SKILL.md` holds short rules with one-line reasons, under about 500 words.
+- Each `SKILL.md` holds short rules with one-line reasons, aiming at about 500 words. At v0.1 they run 508 to
+  614 words; detail moves to `references/` rather than growing them.
 - Long worked cases and numbers go in that skill's `references/cases.md`, dated and sourced.
 - Templates that a skill writes into a new project live in its `templates/`.
 - The framework keeps its own decision log in [docs/decisions.md](docs/decisions.md) and its research rounds in
@@ -52,7 +55,8 @@ At the end of a project, `project-retro` turns lessons into changes here. A new 
 the right `SKILL.md` plus a dated case; a rule that did not help is softened or deleted. Long stories never go in
 `SKILL.md`. The steps are in
 [skills/project-retro/references/how-to-add-a-lesson.md](skills/project-retro/references/how-to-add-a-lesson.md).
-Bump the version in `.claude-plugin/plugin.json` and `marketplace.json` with each change.
+Bump the version in `.claude-plugin/plugin.json` and `marketplace.json` with each change, and tag the merged
+release `vX.Y.Z`: the `AGENTS.md` template links to the tag.
 
 Skills and rules change only when the owner points out a problem or approves a proposed change. Claude proposes
 changes and does not make them on its own, even after a retro or a failing eval.

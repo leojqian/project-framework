@@ -16,7 +16,7 @@ obvious, and say so.
 1. **Write the proposal as one paragraph,** with the appetite (how much time or money it is worth), what it will
    not do, how success will be judged, and the point at which you would stop. Add the constraints and, if the
    work is judged or sold, the brief or rubric.
-2. **Brief 2–3 reviewers in clean contexts** (fresh subagents, or people who have not heard your pitch). Give
+2. **Brief 2–3 reviewers in clean contexts** (one project; fresh subagents, or people who have not heard your pitch). Give
    each the proposal only: never your conclusion, your preferred answer or your worries, or they will confirm
    them. Give each a different seat: the person who will use or judge it, a domain expert, a methodologist.
    When the stakes are high, make one reviewer a person or a different model, so the reviewers do not share one
