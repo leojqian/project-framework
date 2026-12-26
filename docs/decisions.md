@@ -96,6 +96,18 @@ out the working-rules snapshot (no rule to treat peer and subagent reports as cl
 plugin arm of benchmark-kickoff 0.6 and 0.2, so single runs are noisy. Traces were not kept (`--keep-temp` was not
 set). Fixes are proposed to the owner, not made (D18).
 
+Run 3 (2026-12-25, after fixes A and B in D19; a check of the fixes, not a clean test; `--keep-temp`; the two
+kickoff cases only, $2.20 + $2.77). new-hackathon-kickoff: 0.60 with the plugin / 0.20 without; gates and the cut
+list now pass in the plugin arm. Two findings from the kept traces: (1) the plugin arm read the `AGENTS.md`
+template and the revised step 5, then wrote its own shorter `AGENTS.md` that again left out the rule on peer and
+subagent reports (2 of 2 runs; fix B did not work); (2) it started from hackathon-playbook, not project-playbook,
+and ran no design review (in run 2, project-playbook started and a review ran). benchmark-kickoff: 0.40 / 0.20; the
+plugin arm planned the review and prior-art search before fixing the design. Its `docs/spec.md` has the human
+anchor, private seeds and a canary that the graders failed it for, so those misses are in the final-message
+summary, not the design. The no-plugin arm's design has neither a human reference nor a canary. The plugin arm of
+the hackathon case also fetched web pages with `curl`, which the case's tool limits do not block. Eval spend so
+far: $14.41.
+
 **D10. The public repo is created at hand-off.** The plan created the GitHub repo before writing. Nothing needs to
 be public until there is something to review, so the repo is created, `main` pushed and the PR opened together, at
 hand-off, under one go-ahead from the owner.
