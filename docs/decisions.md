@@ -201,3 +201,17 @@ skill, a confirm-after checklist label and per-commit secret scans, transcript e
 research follow-ups (testing whether same-model reviewers are independent; re-classifying the revised skills).
 Cost if wrong: a gap the experts flagged shows up in use before it is fixed.
 
+**D20. A shorter, copied working-rules section; hackathon-playbook runs the playbook first (2026-12-26).**
+Status: accepted by the owner. Context: in two runs the plugin arm rewrote `AGENTS.md` and fully kept only 5 of
+the 11 working rules, a different 5 each time, even after D19's fix B; and in one of two hackathon runs
+hackathon-playbook started first and no design review ran. Decision: (1) section 9 keeps the 6 rules that guard
+against a failure seen on CapacityBench and that Claude did not reliably follow unprompted: log decisions, owners
+and status on teams, the real path early, checks that can fail with a control, check numbers and peer reports
+against their source, and rules change only with the owner's approval. Dropped from section 9 because they repeat
+another section or skill: the second reader (pre-release-check), no secrets and paid-resource limits (template
+section 6), must-never rules get a check (section 5's format), and "a peer report is never the owner's approval"
+(Claude Code already enforces it). (2) Step 5 copies the template with `cp`, then fills in sections 1–8 and leaves
+section 9 as copied. (3) The shorthand table and the "Ignore" line are optional. (4) hackathon-playbook says to
+run project-playbook first if it has not run. Evidence: one project and three eval runs. Cost if wrong: a dropped
+rule is missed in a project whose agents lack the plugin.
+

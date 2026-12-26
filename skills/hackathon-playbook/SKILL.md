@@ -8,6 +8,9 @@ description: Use when preparing for or taking part in a hackathon, game jam, bui
 The add-on to `project-playbook` for a time-boxed, judged event. The bottleneck is build time, not compute: plan
 by gates, not by typing time. The cases are in `references/cases.md`.
 
+If `project-playbook` has not run for this project, run it first: this skill adds to its steps (design review,
+kickoff files), it does not replace them.
+
 ## Before the event
 - **Read the rules,** including what may be prepared beforehand. Do only what they allow, and declare pre-event
   work, reused code and AI use where they ask.

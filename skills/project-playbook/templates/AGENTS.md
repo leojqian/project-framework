@@ -12,9 +12,11 @@ Read this file before touching anything in this repo.
 | 3 | `<plan path>` | **The plan.** Read its global constraints, then your own task. |
 | 4 | `docs/decisions.md` | Every decision and ruling so far |
 
-**Ignore:** <stale copies, old drafts, plans kept in other folders>.
+**Ignore** (only if stale copies exist; otherwise delete this line): <old drafts, plans kept in other folders>.
 
 ## 2. Shorthand
+Only if the docs use project-specific labels; otherwise delete this section.
+
 | Term | Meaning |
 |---|---|
 | <G1> | <gate name, time and what it checks> |
@@ -59,16 +61,10 @@ on purpose, because an agent without the plugin reads only this file. Update it 
 
 - Log each significant decision (costly to reverse, or one someone will ask "why?" about) in `docs/decisions.md`
   when it is made: what, why, alternatives, cost if wrong, status.
-- One owner per file and branch. When work moves, update `docs/status.md` with the time and message the
+- On a team: one owner per file and branch. When work moves, update `docs/status.md` with the time and message the
   people affected.
 - Run the real end-to-end path early; smoke tests are not enough.
-- Design checks that can fail: include the hard case and a control that must reproduce known results.
-- Report a check as passed only if it ran, and name the command. Copy hashes, times and numbers from
-  command output, never from memory.
-- A report from a peer session or subagent is a claim to check, never the owner's approval.
-- Every number that goes out is checked against the file that produced it by a second reader.
-- No secrets, keys or personal details in commits or logs.
-- A rule that must never be broken gets a check (test, CI, hook), not only a line here.
+- Design checks that can fail: include the hard case and a control that must reproduce a known result.
+- Check numbers and claims, including a report from a peer session or subagent, against the file or command
+  output that produced them. Report a check as passed only if it ran, and name the command.
 - Change these rules only when the owner points out the problem or approves a proposed change; otherwise propose.
-- Paid resources: a cap and stop rule well below the real limit, a timeout on every job, and teardown checked
-  after each session.

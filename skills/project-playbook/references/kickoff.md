@@ -20,9 +20,9 @@ within an hour.
 Every agent and teammate reads it first, so it carries only what they cannot work out from the code. Keep it
 short (under about 200 lines); link to the spec rather than repeating it.
 - **What this is:** one paragraph, plus how the work is scored or judged.
-- **Read in this order:** a table naming this file, the spec and the plan at their exact paths, and an
-  "Ignore" list of stale copies (old drafts, plans in other folders).
-- **Shorthand:** every label the docs use (gate names, roles, priority words, split names).
+- **Read in this order:** a table naming this file, the spec and the plan at their exact paths; an "Ignore" list
+  only if stale copies exist (old drafts, plans in other folders).
+- **Shorthand,** only if the docs use project-specific labels (gate names, roles, priority words, split names).
 - **Who owns what:** role, person, files and tasks owned: the owner is the accountable reviewer, not the only
   editor. On a team, mirror it in `CODEOWNERS`. Roles in the docs; names only if the repo is private.
 - **How to pick up a task:** check what is done, isolate in a worktree and branch, follow the plan's steps, log
@@ -33,8 +33,8 @@ short (under about 200 lines); link to the spec rather than repeating it.
 - **Commands:** install, test, run, reproduce, with a dated note of what last ran green from a fresh clone and
   what was not run.
 - **Editing the docs:** re-read before editing, edit surgically, keep the spec and plan consistent in one commit.
-- **Working rules (project-framework vX.Y):** the snapshot block from the template, with its version and a link
-  to that version's file. This is a deliberate, pinned copy: a teammate's agent without the plugin reads only
+- **Working rules (project-framework vX.Y):** section 9, which arrives with the copied template; leave it
+  unchanged. This is a deliberate, pinned copy: a teammate's agent without the plugin reads only
   `AGENTS.md`, so a link alone would not reach it. Update it on purpose, never silently.
 
 ## The spec without superpowers
