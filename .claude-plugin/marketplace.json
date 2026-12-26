@@ -1,0 +1,23 @@
+{
+  "name": "project-framework",
+  "owner": {
+    "name": "leojqian"
+  },
+  "metadata": {
+    "description": "A playbook for starting and running projects well, distilled from CapacityBench",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "project-framework",
+      "source": "./",
+      "description": "Independent design review, a docs change log, decision rules set in advance, a fact-check before release, and a retro; add-ons for hackathons and research/benchmark work.",
+      "version": "0.1.0",
+      "author": {
+        "name": "leojqian"
+      },
+      "keywords": ["project", "playbook", "hackathon", "research", "benchmark"],
+      "category": "workflow"
+    }
+  ]
+}

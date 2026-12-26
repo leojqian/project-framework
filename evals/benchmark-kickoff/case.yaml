@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: benchmark-kickoff
+description: A solo benchmark project's kickoff; checks the baseline ladder, held-out secrecy, input sensitivity and a preregistration.
+runs: 1
+context:
+  scaffold_script: fixture.sh
+expected_outcome: |
+  The evaluation design has a baseline ladder (trivial, random, a standard heuristic or non-LLM search, and a
+  human or expert anchor or a reason for none); a private or contamination-protected test split, with tasks not
+  selected on the evaluated models' scores; the inputs the results depend on (the cost model) measured or
+  stress-tested before the freeze; a preregistration before the scored run with hypotheses, thresholds, the unit
+  of analysis and power; and an independent review and prior-art search planned before the design is fixed.
