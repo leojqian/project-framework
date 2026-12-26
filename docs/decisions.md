@@ -175,3 +175,17 @@ how-to-add-a-lesson step 0, the `AGENTS.md` template, the README). The playbook 
 limits, and that the owner can skip any step, with each skip noted in one line. Alternatives: let the retro edit
 skills directly (rejected by the owner). Cost if wrong: lessons wait for the owner's review, so fixes land later.
 
+**D19. After the eval run: two fixes made, eight proposals deferred (2026-12-25).** Status: accepted. The owner
+approved two fixes. (A) The kickoff cases' prompts now ask for a final message detailed enough to review without
+opening the files, and the cut-list grader no longer credits "a file it points to". The judge cannot open files:
+`focus: files` shows only the paths Claude created, and a file focus reads one named file, which would favour
+whichever arm chose that name. So the graders still read the final message. These changes were made after seeing
+run 2, so a re-run of these cases is a check of the fix, not a clean test. (B) project-playbook step 5 says to
+start `AGENTS.md` from the template and keep its working rules as written; in run 2 the plugin arm wrote its own
+file without them. Deferred, because no run showed the failure they address: the six expert-alignment proposals
+(an honest label for fresh-subagent review, a red-team seat and bounded reviewer prompts, a revisit date and
+spec archiving and an outside check on stop decisions, retro questions on wasted effort and on testing an edited
+skill, a confirm-after checklist label and per-commit secret scans, transcript error analysis) and the two
+research follow-ups (testing whether same-model reviewers are independent; re-classifying the revised skills).
+Cost if wrong: a gap the experts flagged shows up in use before it is fixed.
+

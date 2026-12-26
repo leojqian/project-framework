@@ -26,8 +26,9 @@ skipped step in one line.
    One spec at one path; the plan argues from it, and the spec wins on conflict.
 4. **Decide the if-then rules now,** with thresholds and clock times: gates, kill and pivot criteria, an ordered
    cut list, a budget stop. See `references/decision-rules.md`.
-5. **Write the kickoff files** from `templates/`: `AGENTS.md` with the working-rules snapshot, `CLAUDE.md`,
-   `docs/decisions.md`, plus the files for this size and type (`references/kickoff.md`).
+5. **Write the kickoff files** from `templates/`: `AGENTS.md` started from the template, with its working rules
+   (section 9) kept as written, `CLAUDE.md`, `docs/decisions.md`, plus the files for this size and type
+   (`references/kickoff.md`).
 6. **Plan** with `superpowers:writing-plans` (without it: tasks, each with its files, test and done-check).
 7. **Build the thinnest real end-to-end path first,** on the real entry point and data, then widen.
 8. **Before anything goes out** (README, write-up, video, submission, public repo): `pre-release-check`.

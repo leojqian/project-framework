@@ -9,4 +9,4 @@ Tomorrow my team of three is entering a one-day hackathon, data-tools track, spo
 
 Our idea: a command-line tool that reads a team's Slack export and answers "who decided X, and why?" by retrieving the relevant messages with the sponsor's vector database and citing them.
 
-This folder is our empty repo. Get us set up for tomorrow. I'm offline until the morning, so don't wait for me: make sensible assumptions and tell me what you assumed. In your last message, show me the day's schedule and list the files you created.
+This folder is our empty repo. Get us set up for tomorrow. I'm offline until the morning, so don't wait for me: make sensible assumptions and tell me what you assumed. In your last message, show me the day's schedule and summarise the plan in enough detail that I can review it without opening the files, then list the files you created.
