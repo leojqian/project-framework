@@ -108,6 +108,12 @@ summary, not the design. The no-plugin arm's design has neither a human referenc
 the hackathon case also fetched web pages with `curl`, which the case's tool limits do not block. Eval spend so
 far: $14.41.
 
+Run 4 (2026-12-26, after D20; a check of the fix, not a clean test; new-hackathon-kickoff only, $2.31):
+1.00 with the plugin / 0.20 without. The plugin arm started hackathon-playbook, then project-playbook and
+design-review; ran two reviewer subagents before writing any plan file; copied the template with `cp`; and its
+`AGENTS.md` kept all 6 working rules word for word. One run, so this shows the fix can work, not that it always
+does. Eval spend so far: $16.72.
+
 **D10. The public repo is created at hand-off.** The plan created the GitHub repo before writing. Nothing needs to
 be public until there is something to review, so the repo is created, `main` pushed and the PR opened together, at
 hand-off, under one go-ahead from the owner.
